@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Retain PostgreSQL16 and its entrypoint, replacing only the outdated gosu
 # binary with the same upstream1.19 source and patched build dependencies.
-FROM docker.io/library/golang:1.27.3-alpine AS gosu-build
+FROM docker.io/library/golang:1.27.5-alpine AS gosu-build
 ADD --checksum=sha256:b7d2124c326cc8f2c891044b708483ce2f10c360b0b254a0ddfce345f97b6e19 https://proxy.golang.org/github.com/tianon/gosu/@v/v0.0.0-20250923190938-6456aaa0f3c8.zip /tmp/gosu.zip
 WORKDIR /build
 COPY deploy/gosu/go.mod deploy/gosu/go.sum ./
