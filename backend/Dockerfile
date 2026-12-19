@@ -5,7 +5,7 @@
 # `harvester` — worker с yt-dlp для сборщика субтитров (ADR-022).
 # api — последняя стадия, поэтому сборка без --target по-прежнему даёт api.
 
-FROM golang:1.26.10-alpine AS build
+FROM golang:1.26.12-alpine AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
