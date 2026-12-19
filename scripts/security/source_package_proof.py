@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from check_scan_inventory import check
 
 MODULE = "github.com/IEZhu/class/backend"
-GO_VERSION = "go1.26.10"
+GO_VERSION = "go1.26.12"
 ENVIRONMENT = {
     "GOOS": "linux", "GOARCH": "amd64", "CGO_ENABLED": "0",
     "GOTOOLCHAIN": GO_VERSION, "GOFLAGS": "-mod=readonly", "GOWORK": "off",
